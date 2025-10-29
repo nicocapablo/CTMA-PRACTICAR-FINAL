@@ -689,6 +689,1258 @@ const preguntas = [
     "d) Les auditories externes són obligatòries tant en el Reglament EMAS com en la norma ISO 14001."
   ],
   correcta: "c"
+},
+{
+"pregunta": "¿Qué establece el Real Decreto Legislativo 1/2016?",
+"opciones": [
+"a) La regulación de la gestión de residuos urbanos.",
+"b) El texto refundido de la Ley de prevención y control integrados de la contaminación.",
+"c) La creación del sistema EMAS.",
+"d) La regulación del comercio europeo de emisiones."
+],
+"correcta": "b",
+"explicacion": "El RDL 1/2016 unifica y actualiza toda la normativa de la Ley 16/2002 (IPPC) y sus modificaciones, consolidando el régimen de Autorización Ambiental Integrada según la Directiva 2010/75/UE."
+},
+{
+"pregunta": "¿Qué objetivo tiene la Ley 20/2009 de Cataluña (PCAA)?",
+"opciones": [
+"a) Controlar el comercio de emisiones de gases de efecto invernadero.",
+"b) Regular las actividades industriales con enfoque integrado y preventivo.",
+"c) Promover la educación ambiental.",
+"d) Establecer ayudas a empresas sostenibles."
+],
+"correcta": "b",
+"explicacion": "La Llei 20/2009 regula la intervención administrativa ambiental en Catalunya mediante un sistema preventivo e integrado que aplica la Directiva 2010/75/UE."
+},  
+{
+  "texto": "Quin és l’objectiu principal del Reial decret legislatiu 1/2016?",
+  "opciones": [
+    "a) Regular la gestió dels residus municipals",
+    "b) Aprovar el text refós de la Llei de prevenció i control integrats de la contaminació",
+    "c) Crear el sistema europeu d’etiquetatge ecològic",
+    "d) Establir normes sobre comerç d’emissions"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina d’aquestes lleis substitueix el vell RAMINP de 1961?",
+  "opciones": [
+    "a) Llei 16/2002",
+    "b) Llei 20/2009",
+    "c) Llei 3/1998",
+    "d) Reial decret 815/2013"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quina és la funció de la Llei 20/2009 (PCAA) a Catalunya?",
+  "opciones": [
+    "a) Regular el comerç d’emissions de CO₂",
+    "b) Regular la intervenció administrativa ambiental de les activitats",
+    "c) Subvencionar empreses verdes",
+    "d) Aprovar el protocol de Kyoto"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La Llei 3/1998 d’intervenció integral de l’administració ambiental va ser important perquè...",
+  "opciones": [
+    "a) Va implantar per primer cop el concepte de control ambiental integrat",
+    "b) Va substituir la Directiva europea IPPC",
+    "c) Va eliminar els permisos ambientals",
+    "d) Només aplicava a activitats agrícoles"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quin tipus d’activitats regula l’Annex I de la Llei 20/2009?",
+  "opciones": [
+    "a) Activitats d’impacte ambiental baix",
+    "b) Activitats potencialment molt contaminants",
+    "c) Activitats domèstiques i de serveis",
+    "d) Activitats agrícoles familiars"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons la Llei 20/2009, quina administració és competent per autoritzar les activitats de l’Annex I?",
+  "opciones": [
+    "a) L’ajuntament",
+    "b) El consell comarcal",
+    "c) La Generalitat de Catalunya",
+    "d) El Ministeri d’Indústria"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "En el marc de la gestió ambiental, les BAT (Best Available Techniques) són...",
+  "opciones": [
+    "a) Bones accions de transparència",
+    "b) Millors tècniques disponibles per minimitzar l’impacte ambiental",
+    "c) Bones pràctiques d’empresa social",
+    "d) Beneficis ambientals totals"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La norma ISO 14001 és...",
+  "opciones": [
+    "a) Una norma voluntària de gestió ambiental",
+    "b) Una llei europea obligatòria",
+    "c) Un sistema de comerç d’emissions",
+    "d) Una directiva per a productes ecològics"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quin és el model de gestió sobre el qual es basa la ISO 14001?",
+  "opciones": [
+    "a) Model lineal de control",
+    "b) Model PDCA (Planificar, Fer, Comprovar, Actuar)",
+    "c) Model d’avaluació anual",
+    "d) Model europeu EMAS"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Reglament EMAS és...",
+  "opciones": [
+    "a) Un reglament europeu voluntari més exigent que la ISO 14001",
+    "b) Una norma internacional obligatòria",
+    "c) Un sistema de certificació de productes ecològics",
+    "d) Un programa de reducció d’emissions de gasos GEH"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La diferència principal entre ISO 14001 i EMAS és que...",
+  "opciones": [
+    "a) EMAS és obligatori per a totes les empreses europees",
+    "b) EMAS requereix una declaració ambiental pública i validada",
+    "c) ISO 14001 exigeix més requisits legals que EMAS",
+    "d) ISO 14001 només aplica al sector públic"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’ecoetiqueta europea (Ecolabel) serveix per...",
+  "opciones": [
+    "a) Certificar que un producte té baix impacte ambiental durant el seu cicle de vida",
+    "b) Certificar empreses sostenibles",
+    "c) Autoritzar instal·lacions IPPC",
+    "d) Substituir la ISO 14001"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La política ambiental d’una organització ha d’incloure...",
+  "opciones": [
+    "a) Compromís amb la millora contínua i el compliment legal",
+    "b) Objectius financers",
+    "c) Plans de màrqueting verd",
+    "d) Mesures de reducció de costos laborals"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La declaració ambiental és un instrument propi de...",
+  "opciones": [
+    "a) ISO 14001",
+    "b) EMAS",
+    "c) Llei 16/2002",
+    "d) ISO 9001"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin dels següents gasos NO és d’efecte hivernacle?",
+  "opciones": [
+    "a) CO₂",
+    "b) CH₄",
+    "c) O₂",
+    "d) N₂O"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "El potencial d’escalfament global (GWP) mesura...",
+  "opciones": [
+    "a) El poder contaminant dels residus sòlids",
+    "b) L’efecte de cada gas respecte al CO₂",
+    "c) La radiació solar absorbida per l’atmosfera",
+    "d) La temperatura mitjana del planeta"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons el IPCC, l’increment de temperatura entre 1850 i 2020 és aproximadament de...",
+  "opciones": [
+    "a) 0,5 ºC",
+    "b) 1,09 ºC",
+    "c) 2,7 ºC",
+    "d) 3,5 ºC"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’escenari SSP1-1.9 preveu...",
+  "opciones": [
+    "a) Emissions zero al 2050 i augment de 1,5 ºC el 2100",
+    "b) Duplicació d’emissions el 2050",
+    "c) Reducció parcial al 2070 amb augment de 4 ºC",
+    "d) Cap canvi en la tendència actual"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "L’escenari SSP5-8.5 representa...",
+  "opciones": [
+    "a) Un futur amb polítiques verdes estrictes",
+    "b) L’escenari més pessimista amb +4,4 ºC el 2100",
+    "c) El nivell actual de reducció d’emissions",
+    "d) Un escenari d’estabilització climàtica"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El canvi climàtic afecta més intensament...",
+  "opciones": [
+    "a) L’hemisferi sud",
+    "b) L’Àrtic i l’hemisferi nord",
+    "c) Les zones tropicals",
+    "d) Les illes del Pacífic"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina d’aquestes NO és una estratègia contra el canvi climàtic?",
+  "opciones": [
+    "a) Mitigació",
+    "b) Adaptació",
+    "c) Contaminació controlada",
+    "d) Reducció d’emissions"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "Quina organització va crear el IPCC el 1988?",
+  "opciones": [
+    "a) La Unió Europea",
+    "b) L’ONU i la WMO",
+    "c) L’OCDE",
+    "d) L’OMS"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Protocol de Kyoto va entrar en vigor el 2005 gràcies a la ratificació de...",
+  "opciones": [
+    "a) EUA",
+    "b) Rússia",
+    "c) Japó",
+    "d) Alemanya"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons el Protocol de Kyoto, els països desenvolupats havien de reduir les emissions en un...",
+  "opciones": [
+    "a) 2% respecte 1990",
+    "b) 5% respecte 1990",
+    "c) 8% respecte 1990",
+    "d) 10% respecte 2000"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Mecanisme de Desenvolupament Net (MDL) consisteix en...",
+  "opciones": [
+    "a) Projectes entre països desenvolupats per reduir emissions",
+    "b) Projectes en països en desenvolupament finançats per països desenvolupats",
+    "c) Canvi de drets d’emissió dins un mateix país",
+    "d) Instal·lació de filtres d’aire en indústries"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’Acord de París (2015) té com a objectiu principal...",
+  "opciones": [
+    "a) Limitar l’escalfament global per sota dels 2 ºC",
+    "b) Substituir la ISO 14001",
+    "c) Reduir les emissions només als països pobres",
+    "d) Eliminar el Protocol de Kyoto"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El comerç europeu de drets d’emissió es regula mitjançant...",
+  "opciones": [
+    "a) La Directiva 2003/87/CE",
+    "b) La Llei 16/2002",
+    "c) El Reglament EMAS",
+    "d) La Llei 1/2005"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "A Espanya, el comerç de drets d’emissió es regula principalment amb...",
+  "opciones": [
+    "a) La Llei 20/2009",
+    "b) La Llei 1/2005",
+    "c) El RDL 1/2016",
+    "d) El Reial decret 1370/2006"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Pla Nacional d’Assignació de Drets d’Emissió serveix per...",
+  "opciones": [
+    "a) Assignar quotes de CO₂ a cada instal·lació industrial",
+    "b) Crear nous impostos ambientals",
+    "c) Reduir el consum d’aigua a les indústries",
+    "d) Regular els abocaments al mar"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quin gas es redueix un 8% a Europa segons l’Annex B del Protocol de Kyoto?",
+  "opciones": [
+    "a) CO₂",
+    "b) N₂O",
+    "c) CH₄",
+    "d) Tots els anteriors"
+  ],
+  "correcta": "d"
+},
+{
+  "texto": "En el marc de la ISO 14001, l’auditoria ambiental interna serveix per...",
+  "opciones": [
+    "a) Verificar el compliment dels requisits del sistema de gestió ambiental",
+    "b) Avaluar l’eficiència econòmica de l’empresa",
+    "c) Determinar la productivitat dels treballadors",
+    "d) Revisar l’estat financer"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quina diferència principal hi ha entre sostenibilitat forta i sostenibilitat feble?",
+  "opciones": [
+    "a) La forta assumeix que el capital natural és insubstituïble",
+    "b) La feble considera que la natura no té valor econòmic",
+    "c) La forta admet la substitució del capital natural per capital tecnològic",
+    "d) La feble defensa que no hi ha límits ecològics"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Segons la Directiva 2010/75/UE, la revisió de l'autorització ambiental integrada s'ha de fer...",
+  "opciones": [
+    "a) Cada 10 anys o quan ho demani l’empresa",
+    "b) Quan es publiquin noves Conclusions BAT aplicables al sector",
+    "c) Només quan hi hagi un accident ambiental",
+    "d) Cada vegada que canvia la direcció de l’empresa"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin dels següents documents conté els valors límit d’emissió sectorials?",
+  "opciones": [
+    "a) El Reglament EMAS",
+    "b) Les Conclusions BAT",
+    "c) L’Acord de París",
+    "d) La ISO 14004"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "En un Sistema de Gestió Ambiental, el terme 'aspecte ambiental significatiu' fa referència a...",
+  "opciones": [
+    "a) Qualsevol activitat econòmica amb beneficis ambientals",
+    "b) Un element d’una activitat que pot tenir un impacte ambiental notable",
+    "c) El resultat positiu de les polítiques ambientals",
+    "d) Una pràctica verda reconeguda per EMAS"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La política ambiental d’una empresa segons ISO 14001 ha d’incloure com a mínim...",
+  "opciones": [
+    "a) Objectius financers ambientals anuals",
+    "b) Compromís amb la prevenció de la contaminació i la millora contínua",
+    "c) Un pla d’inversions en tecnologia verda",
+    "d) L’aprovació prèvia del Departament d’Acció Climàtica"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El concepte de 'capacitat de càrrega' indica...",
+  "opciones": [
+    "a) La quantitat d’emissions màximes autoritzades per un territori",
+    "b) La superfície productiva necessària per sostenir el consum d’una població",
+    "c) La massa total de CO₂ que pot absorbir la biosfera anualment",
+    "d) El nombre d’espècies que pot albergar un ecosistema"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina de les següents afirmacions sobre la capa d’ozó és correcta?",
+  "opciones": [
+    "a) El seu deteriorament augmenta la temperatura global",
+    "b) Protegeix la Terra de la radiació ultraviolada",
+    "c) Està situada a la troposfera inferior",
+    "d) La seva reducció és causa directa del canvi climàtic"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin és l’objectiu principal del Protocol de Kyoto?",
+  "opciones": [
+    "a) Establir un mercat mundial d’energia verda",
+    "b) Reduir les emissions de gasos d’efecte hivernacle respecte a 1990",
+    "c) Promoure la sostenibilitat en països en desenvolupament",
+    "d) Crear el sistema europeu d’ecoetiquetes"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin mecanisme del Protocol de Kyoto permet a un país finançar projectes en un altre per compensar emissions?",
+  "opciones": [
+    "a) Mecanisme de Desenvolupament Net",
+    "b) Implementació Conjunta",
+    "c) Comerç de Drets d’Emissió",
+    "d) Compensació Voluntària de Carboni"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En el marc de la ISO 14001, el cicle PDCA significa...",
+  "opciones": [
+    "a) Preparar, Desenvolupar, Controlar, Avaluar",
+    "b) Planificar, Fer, Comprovar, Actuar",
+    "c) Planificar, Determinar, Calcular, Aplicar",
+    "d) Produir, Distribuir, Controlar, Auditar"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina diferència clau hi ha entre un Sistema ISO 14001 i un Sistema EMAS?",
+  "opciones": [
+    "a) EMAS requereix una declaració ambiental pública validada",
+    "b) ISO 14001 és obligatori i EMAS voluntari",
+    "c) EMAS no requereix auditories internes",
+    "d) ISO 14001 només s’aplica a Europa"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El potencial d’escalfament global (GWP) s’expressa habitualment en relació amb...",
+  "opciones": [
+    "a) El metà (CH₄)",
+    "b) El diòxid de carboni (CO₂)",
+    "c) L’òxid nitrós (N₂O)",
+    "d) Els hidrofluorocarbonis (HFC)"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina d’aquestes situacions representa un cas de mitigació climàtica?",
+  "opciones": [
+    "a) Construir dics per evitar inundacions",
+    "b) Reforestar zones degradades per capturar CO₂",
+    "c) Crear protocols d’evacuació per onades de calor",
+    "d) Millorar la gestió sanitària durant sequeres"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons els escenaris SSP, quin representa el futur més optimista?",
+  "opciones": [
+    "a) SSP2-4.5",
+    "b) SSP1-1.9",
+    "c) SSP3-7.0",
+    "d) SSP5-8.5"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina institució coordina el mercat europeu de drets d’emissió (ETS)?",
+  "opciones": [
+    "a) L’Agència Europea del Medi Ambient",
+    "b) La Comissió Europea",
+    "c) El Banc Central Europeu",
+    "d) L’ONU"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’Acord de París obliga els països signants a revisar els seus compromisos...",
+  "opciones": [
+    "a) Cada 3 anys",
+    "b) Cada 5 anys",
+    "c) Cada 10 anys",
+    "d) Només quan hi ha cimeres COP extraordinàries"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin dels següents gasos té un potencial d’escalfament global més alt?",
+  "opciones": [
+    "a) CO₂",
+    "b) CH₄",
+    "c) N₂O",
+    "d) SF₆"
+  ],
+  "correcta": "d"
+},
+{
+  "texto": "El comerç internacional d’emissions segons Kyoto permet que...",
+  "opciones": [
+    "a) Els països comprin o venguin drets d’emissió no utilitzats",
+    "b) Les empreses intercanviïn energia renovable",
+    "c) Els països augmentin les seves emissions sense límits",
+    "d) Només els països en desenvolupament participin"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "L’Annex B del Protocol de Kyoto estableix...",
+  "opciones": [
+    "a) Els percentatges de reducció de GEH per a cada regió",
+    "b) Els límits d’emissió de substàncies tòxiques",
+    "c) Les sancions econòmiques per excés d’emissions",
+    "d) Els criteris d’auditoria ambiental"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quin any es va crear el Panel Intergovernamental sobre Canvi Climàtic (IPCC)?",
+  "opciones": [
+    "a) 1987",
+    "b) 1988",
+    "c) 1990",
+    "d) 1992"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La Directiva europea 2003/87/CE té com a objectiu principal...",
+  "opciones": [
+    "a) Regular el comerç europeu de drets d’emissió",
+    "b) Fixar els valors límit de soroll industrial",
+    "c) Crear els plans nacionals de residus",
+    "d) Establir normes sobre energia renovable"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El terme 'downscaling' en els models climàtics fa referència a...",
+  "opciones": [
+    "a) Reduir la concentració de GEH",
+    "b) Adaptar models globals a escales regionals",
+    "c) Estimar la radiació solar global",
+    "d) Simplificar els models AOGCM"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons la ISO 14001, la revisió per la direcció serveix per...",
+  "opciones": [
+    "a) Revisar l’eficàcia i la millora del sistema de gestió ambiental",
+    "b) Aprovar el pressupost anual d’inversions",
+    "c) Supervisar els informes de qualitat ISO 9001",
+    "d) Determinar el pla de màrqueting verd"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quina afirmació sobre la Llei 16/2002 (IPPC) és correcta?",
+  "opciones": [
+    "a) Aplica només a activitats agrícoles",
+    "b) Introdueix el concepte d’Autorització Ambiental Integrada",
+    "c) Regula únicament la contaminació acústica",
+    "d) És una norma autonòmica catalana"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quina d’aquestes funcions NO forma part d’un Sistema de Gestió Ambiental segons ISO 14001?",
+  "opciones": [
+    "a) Identificar aspectes ambientals",
+    "b) Establir objectius i metes ambientals",
+    "c) Fixar preus dels productes verds",
+    "d) Fer auditories internes"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "El Reglament EMAS obliga les organitzacions a publicar...",
+  "opciones": [
+    "a) Una declaració ambiental validada per un verificador acreditat",
+    "b) Un informe financer sostenible anual",
+    "c) Els seus balanços de carboni mensuals",
+    "d) Les seves dades comercials"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En l’escenari SSP3-7.0, les emissions...",
+  "opciones": [
+    "a) Disminueixen progressivament fins a zero el 2100",
+    "b) Es dupliquen respecte als nivells actuals el 2100",
+    "c) Es mantenen estables fins al 2050",
+    "d) S’eliminaran completament abans del 2080"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Pla Nacional d’Assignació de Drets d’Emissió estableix que cada instal·lació...",
+  "opciones": [
+    "a) Ha de presentar un informe verificat anual d’emissions",
+    "b) Pot vendre emissions sense límit",
+    "c) Està exempta de controls si té ISO 14001",
+    "d) Només paga per emissions superiors al 10%"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El gas d’efecte hivernacle amb major vida atmosfèrica és...",
+  "opciones": [
+    "a) CH₄",
+    "b) CO₂",
+    "c) SF₆",
+    "d) N₂O"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "El terme 'ecoeficiència' descriu...",
+  "opciones": [
+    "a) L’ús eficient dels recursos per minimitzar l’impacte ambiental i maximitzar el valor",
+    "b) L’aplicació de filtres a totes les fàbriques",
+    "c) La capacitat d’un ecosistema per recuperar-se",
+    "d) La reducció total d’emissions a zero"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Quin és l’objectiu principal de la sostenibilitat?",
+  "opciones": [
+    "a) Garantir l’equilibri entre creixement econòmic, social i ambiental",
+    "b) Substituir completament l’economia actual per una ecològica",
+    "c) Eliminar les desigualtats econòmiques globals",
+    "d) Evitar qualsevol impacte sobre el medi ambient"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La sostenibilitat feble es basa en la idea que...",
+  "opciones": [
+    "a) El capital natural és insubstituïble",
+    "b) El capital natural pot ser substituït per capital humà o tecnològic",
+    "c) Els recursos naturals tenen un valor espiritual però no econòmic",
+    "d) No cal considerar límits ecològics"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La sostenibilitat forta està vinculada amb la...",
+  "opciones": [
+    "a) Economia ambiental",
+    "b) Economia ecològica",
+    "c) Economia circular",
+    "d) Economia de mercat"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Quin va ser l’objectiu del Club de Roma i l’Informe Meadows (1972)?",
+  "opciones": [
+    "a) Estudiar els límits del creixement econòmic i ambiental",
+    "b) Crear un sistema de comerç d’emissions",
+    "c) Impulsar la gestió ambiental voluntària",
+    "d) Regular l’ús de l’energia nuclear"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El primer Dia de la Terra es va celebrar l’any...",
+  "opciones": [
+    "a) 1968",
+    "b) 1970",
+    "c) 1972",
+    "d) 1987"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La Comissió Mundial sobre Medi Ambient i Desenvolupament (CMED) va publicar...",
+  "opciones": [
+    "a) L’Acord de París",
+    "b) L’Informe Brundtland, 'Our Common Future'",
+    "c) El Protocol de Kyoto",
+    "d) L’Agenda 21"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La Conferència de Rio de Janeiro de 1992 es coneix també com...",
+  "opciones": [
+    "a) Cimeres de Kioto",
+    "b) Cimeres de la Terra",
+    "c) Acords de París",
+    "d) Programa Agenda 2030"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Reglament EMAS va ser aprovat per primer cop l’any...",
+  "opciones": [
+    "a) 1995",
+    "b) 1996",
+    "c) 1997",
+    "d) 1998"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La sèrie ISO 14000 inclou normes relacionades amb...",
+    "opciones": [
+    "a) La gestió ambiental de les organitzacions",
+    "b) L’etiquetatge ecològic de productes",
+    "c) Els controls fiscals verds",
+    "d) L’avaluació de riscos químics"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Les normes ISO 14040 i ISO 14044 estan relacionades amb...",
+  "opciones": [
+    "a) L’auditoria ambiental",
+    "b) L’Anàlisi del Cicle de Vida (ACV)",
+    "c) L’etiquetatge ecològic",
+    "d) La formació ambiental"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La Llei 16/2002 introdueix el concepte de...",
+  "opciones": [
+    "a) Autorització Ambiental Integrada (AAI)",
+    "b) Declaració Ambiental Pública",
+    "c) Permís d’ecoetiqueta",
+    "d) Sistema voluntari EMAS"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El Reial Decret Legislatiu 1/2016 té com a objectiu principal...",
+  "opciones": [
+    "a) Unificar la legislació sobre prevenció i control integrat de la contaminació",
+    "b) Substituir la Llei 21/2013 d’avaluació ambiental",
+    "c) Crear el mercat europeu de carboni",
+    "d) Promoure l’energia solar a Espanya"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La Llei 3/1998 d’intervenció integral va ser pionera perquè...",
+  "opciones": [
+    "a) Aplicava el control ambiental integrat abans que la resta d’Espanya",
+    "b) Regulava exclusivament els residus urbans",
+    "c) Eliminava les inspeccions ambientals",
+    "d) Només afectava el sector energètic"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La Llei 20/2009 classifica les activitats segons...",
+  "opciones": [
+    "a) El volum de residus generats",
+    "b) El nivell d’impacte ambiental (Annexos I, II, III)",
+    "c) El tipus de combustible utilitzat",
+    "d) El nombre de treballadors"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Les activitats de l’Annex I de la Llei 20/2009 necessiten...",
+  "opciones": [
+    "a) Comunicació ambiental",
+    "b) Llicència municipal",
+    "c) Autorització ambiental de la Generalitat",
+    "d) Permís del Ministeri d’Indústria"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "Les Entitats Ambientals Col·laboradores (EAC) serveixen per...",
+  "opciones": [
+    "a) Fer controls i verificacions ambientals a les instal·lacions",
+    "b) Substituir els ajuntaments en la gestió ambiental",
+    "c) Tramitar subvencions verdes",
+    "d) Fer inspeccions fiscals"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En un Sistema de Gestió Ambiental, la 'política ambiental' ha d’estar...",
+  "opciones": [
+    "a) Documentada, implementada i actualitzada",
+    "b) En revisió constant pel govern",
+    "c) Només en format digital intern",
+    "d) Reservada a la direcció"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Per avaluar els aspectes ambientals, s’utilitzen tres criteris principals:",
+  "opciones": [
+    "a) Escala, probabilitat i durada de l’impacte",
+    "b) Cost, eficiència i temps d’execució",
+    "c) Magnitud, intensitat i color de l’impacte",
+    "d) Producció, transport i distribució"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La significança d’un impacte ambiental es calcula com...",
+  "opciones": [
+    "a) Escala + probabilitat + durada",
+    "b) Escala × probabilitat × durada",
+    "c) Escala − probabilitat + durada",
+    "d) Escala ÷ durada × probabilitat"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Els tres tipus d’objectius ambientals segons la seva finalitat són...",
+  "opciones": [
+    "a) D’ampliació, manteniment i recerca",
+    "b) D’inversió, innovació i gestió",
+    "c) De correcció, mitigació i prevenció",
+    "d) De formació, informació i participació"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "L’ordre correcte del programa de gestió ambiental és...",
+  "opciones": [
+    "a) Acció, temporització, responsable, pressupost",
+    "b) Aspecte significatiu, objectiu, indicador, acció, temporització, responsable, pressupost",
+    "c) Objectiu, acció, pressupost, responsable",
+    "d) Política, acció, revisió, auditoria"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La declaració ambiental segons el reglament EMAS és...",
+  "opciones": [
+    "a) Un instrument de comunicació pública sobre el rendiment ambiental",
+    "b) Un informe intern confidencial",
+    "c) Un certificat financer verd",
+    "d) Un document exclusiu de la ISO 14001"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En el sistema EMAS, la declaració ambiental s’ha d’actualitzar...",
+  "opciones": [
+    "a) Cada 3 mesos",
+    "b) Cada any (o cada 3 anys per a PIMES)",
+    "c) Cada 5 anys",
+    "d) Només quan hi ha incidents ambientals"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Els verificadors ambientals EMAS són...",
+  "opciones": [
+    "a) Institucions acreditades pel govern o per la Generalitat",
+    "b) Membres de l’IPCC",
+    "c) Auditors interns de cada empresa",
+    "d) Consultors independents sense acreditació"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El canvi climàtic és causat principalment per...",
+  "opciones": [
+    "a) L’increment de gasos d’efecte hivernacle",
+    "b) Els canvis en l’eix rotacional de la Terra",
+    "c) Les explosions solars",
+    "d) L’activitat volcànica"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El gas amb major potencial d’escalfament global (GWP) és...",
+  "opciones": [
+    "a) CO₂",
+    "b) CH₄",
+    "c) N₂O",
+    "d) SF₆"
+  ],
+  "correcta": "d"
+},
+{
+  "texto": "Entre 1850 i 2020 la temperatura global ha augmentat aproximadament...",
+  "opciones": [
+    "a) 0,5 ºC",
+    "b) 1,09 ºC",
+    "c) 2,0 ºC",
+    "d) 3,0 ºC"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Segons els escenaris SSP, el SSP5-8.5 preveu...",
+  "opciones": [
+    "a) Reducció d’emissions fins al 2050",
+    "b) Duplicació d’emissions al 2050 i +4,4 ºC el 2100",
+    "c) Emissions nul·les el 2100",
+    "d) Estabilització climàtica abans del 2080"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’Acord de París de 2015 té com a objectiu principal...",
+  "opciones": [
+    "a) Limitar l’increment de temperatura per sota dels 2 ºC",
+    "b) Reemplaçar el Protocol de Montreal",
+    "c) Crear el mercat europeu de carboni",
+    "d) Reduir el CO₂ només als països pobres"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Segons el Protocol de Kyoto, els països desenvolupats havien de reduir les emissions en un...",
+  "opciones": [
+    "a) 2% respecte 1990",
+    "b) 5% respecte 1990",
+    "c) 8% respecte 1990",
+    "d) 10% respecte 2000"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El comerç europeu de drets d’emissió es va establir amb la...",
+  "opciones": [
+    "a) Directiva 2003/87/CE",
+    "b) Llei 20/2009",
+    "c) Directiva 2010/75/UE",
+    "d) Llei 1/2005"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El Pla Nacional d’Assignació de Drets d’Emissió serveix per...",
+  "opciones": [
+    "a) Assignar unitats de carboni a instal·lacions industrials",
+    "b) Establir multes per contaminació",
+    "c) Controlar la qualitat de l’aire",
+    "d) Regular les exportacions d’energia"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El principi bàsic de la Llei 16/2002 és...",
+  "opciones": [
+    "a) Integrar totes les autoritzacions ambientals en un únic procediment",
+    "b) Reduir el nombre d’inspeccions ambientals",
+    "c) Centralitzar la gestió de residus per comunitats autònomes",
+    "d) Crear un sistema voluntari de control d’emissions"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El Reial decret legislatiu 1/2016 és considerat una norma de tipus...",
+  "opciones": [
+    "a) Reglamentari",
+    "b) Text refós que unifica lleis anteriors",
+    "c) De transposició directa de la Directiva 2003/87/CE",
+    "d) Exclusiva per a Catalunya"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Les BAT (Best Available Techniques) s’estableixen a través de...",
+  "opciones": [
+    "a) Les Conclusions BAT publicades per la Unió Europea",
+    "b) Els Plans Nacionals d’Assignació",
+    "c) Les Directives ISO",
+    "d) Les autoritzacions municipals"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Les Conclusions BAT són d’aplicació obligatòria en un termini màxim de...",
+  "opciones": [
+    "a) 1 any des de la seva publicació",
+    "b) 2 anys des de la seva aprovació",
+    "c) 4 anys des de la seva publicació oficial",
+    "d) 5 anys des de la seva entrada en vigor"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "Segons la Llei 20/2009, les activitats de l’Annex II requereixen...",
+  "opciones": [
+    "a) Autorització ambiental integrada",
+    "b) Llicència ambiental municipal",
+    "c) Comunicació prèvia a la Generalitat",
+    "d) Declaració ambiental voluntària"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Les activitats de l’Annex III de la PCAA estan subjectes a...",
+  "opciones": [
+    "a) Comunicació ambiental prèvia",
+    "b) Llicència ambiental",
+    "c) Autorització de residus perillosos",
+    "d) Avaluació d’impacte ambiental obligatòria"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El silenci administratiu per a activitats de l’Annex I de la Llei 20/2009 és...",
+  "opciones": [
+    "a) Positiu",
+    "b) Negatiu",
+    "c) Condicionat",
+    "d) Temporal"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Les entitats ambientals col·laboradores (EAC) realitzen...",
+  "opciones": [
+    "a) Verificacions i controls ambientals per delegació de l’administració",
+    "b) Llicències d’activitats industrials",
+    "c) Certificacions ISO obligatòries",
+    "d) Plans d’emergència municipals"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En el marc ISO 14001, la 'planificació' inclou...",
+  "opciones": [
+    "a) Identificar aspectes ambientals i establir objectius i metes",
+    "b) Revisar la política ambiental cada tres anys",
+    "c) Realitzar auditories externes",
+    "d) Crear un manual de qualitat ISO 9001"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La diferència clau entre ISO 14001 i EMAS és que EMAS...",
+  "opciones": [
+    "a) És una norma internacional obligatòria",
+    "b) Requereix publicació d’una declaració ambiental validada",
+    "c) Només aplica a empreses industrials",
+    "d) No exigeix auditories internes"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La declaració ambiental EMAS ha d’incloure...",
+  "opciones": [
+    "a) La política ambiental, els objectius i les dades de rendiment ambiental",
+    "b) Només els informes financers anuals",
+    "c) Les emissions de CO₂ de tot el país",
+    "d) Les dades de formació del personal"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El contingut de la política ambiental ha d’incloure...",
+  "opciones": [
+    "a) Compromís amb la millora contínua i compliment legal",
+    "b) Objectius de beneficis econòmics",
+    "c) Línies d’inversió energètica",
+    "d) Estratègies de màrqueting verd"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En la identificació d’aspectes ambientals, la 'probabilitat' fa referència a...",
+  "opciones": [
+    "a) La intensitat visual de l’impacte",
+    "b) La possibilitat que es produeixi l’impacte ambiental",
+    "c) La quantitat de residus generats",
+    "d) L’extensió de la superfície afectada"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Un impacte ambiental es considera significatiu quan...",
+  "opciones": [
+    "a) El resultat d’escala × probabilitat × durada és elevat",
+    "b) El resultat d’escala + probabilitat és baix",
+    "c) La durada és inferior a una setmana",
+    "d) Té un cost econòmic alt"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En el programa de gestió ambiental, l’indicador serveix per...",
+  "opciones": [
+    "a) Mesurar el compliment dels objectius fixats",
+    "b) Determinar els costos laborals",
+    "c) Avaluar la política de qualitat",
+    "d) Substituir les auditories ambientals"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Els objectius ambientals poden ser de tres tipus:",
+  "opciones": [
+    "a) D’ampliació, manteniment i recerca",
+    "b) De reducció, prevenció i comunicació",
+    "c) De mitigació, adaptació i restauració",
+    "d) De formació, inversió i promoció"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "La ISO 14001 és una norma...",
+  "opciones": [
+    "a) Obligatòria per a totes les empreses",
+    "b) Voluntària i certificable per tercers",
+    "c) Interna i confidencial",
+    "d) Només per a organismes públics"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Reglament EMAS és gestionat per...",
+  "opciones": [
+    "a) La Comissió Europea",
+    "b) L’ONU",
+    "c) Els governs autonòmics",
+    "d) El Banc Mundial"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Segons la ISO 14001, la revisió per la direcció es fa per...",
+  "opciones": [
+    "a) Avaluar el funcionament i la millora del sistema ambiental",
+    "b) Assignar nous pressupostos",
+    "c) Elaborar informes financers verds",
+    "d) Avaluar la seguretat laboral"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El canvi climàtic està causat principalment per...",
+  "opciones": [
+    "a) L’augment dels gasos d’efecte hivernacle",
+    "b) La rotació terrestre",
+    "c) L’activitat volcànica",
+    "d) Els cicles solars"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Els gasos d’efecte hivernacle principals inclouen...",
+  "opciones": [
+    "a) Vapor d’aigua, CO₂, CH₄, N₂O i gasos fluorats",
+    "b) Oxigen, nitrogen i ozó",
+    "c) Hidrogen, metà i heli",
+    "d) Monòxid de carboni i amoníac"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "El potencial d’escalfament global (GWP) compara cada gas amb...",
+  "opciones": [
+    "a) L’òxid nitrós",
+    "b) El metà",
+    "c) El diòxid de carboni",
+    "d) L’ozó"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "Entre 2011 i 2020 la temperatura global ha augmentat...",
+  "opciones": [
+    "a) 0,6 ºC",
+    "b) 1,09 ºC",
+    "c) 2,0 ºC",
+    "d) 3,5 ºC"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "Els escenaris SSP són utilitzats per...",
+  "opciones": [
+    "a) Preveure possibles futurs climàtics segons les emissions",
+    "b) Calcular el potencial elèctric de la Terra",
+    "c) Estimar el creixement econòmic mundial",
+    "d) Determinar els costos de les polítiques verdes"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "En l’escenari SSP3-7.0, la temperatura augmenta aproximadament...",
+  "opciones": [
+    "a) 1,5 ºC",
+    "b) 2,7 ºC",
+    "c) 3,6 ºC",
+    "d) 4,4 ºC"
+  ],
+  "correcta": "c"
+},
+{
+  "texto": "El canvi climàtic afecta més intensament...",
+  "opciones": [
+    "a) L’hemisferi sud",
+    "b) L’Àrtic i les latituds altes del nord",
+    "c) Les zones equatorials",
+    "d) Les illes oceàniques"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "La primera Conferència Mundial sobre el Clima es va fer el...",
+  "opciones": [
+    "a) 1972",
+    "b) 1979",
+    "c) 1988",
+    "d) 1992"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "El Panel Intergovernamental sobre Canvi Climàtic (IPCC) es va crear el...",
+  "opciones": [
+    "a) 1979",
+    "b) 1988",
+    "c) 1990",
+    "d) 2005"
+  ],
+  "correcta": "b"
+},
+{
+  "texto": "L’Acord de París té com a meta limitar l’increment de temperatura a...",
+  "opciones": [
+    "a) 1,5 ºC – 2 ºC",
+    "b) 3 ºC",
+    "c) 4,4 ºC",
+    "d) 0,5 ºC"
+  ],
+  "correcta": "a"
+},
+{
+  "texto": "Segons el Protocol de Kyoto, la Unió Europea havia de reduir un...",
+  "opciones": [
+    "a) 5%",
+    "b) 6%",
+    "c) 7%",
+    "d) 8%"
+  ],
+  "correcta": "d"
 }
 ];
 // --- FRASES DE ÁNIMO ---
@@ -811,4 +2063,5 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("btnC").onclick = () => responder("c");
   document.getElementById("btnD").onclick = () => responder("d");
 });
+
 
