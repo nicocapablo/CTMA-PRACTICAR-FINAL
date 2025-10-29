@@ -2053,7 +2053,7 @@ document.addEventListener("DOMContentLoaded", () => {
   barajarPreguntas(preguntas); 
   
   // 2. Nos quedamos solo con las 20 primeras (o menos, si el array es más corto)
-  preguntasParaEsteTest = preguntas.slice(0, 20); 
+  preguntasParaEsteTest = preguntas.slice(0, 60); 
 
   mostrarMensaje(`🧠 Bienvenido al test. Se han elegido ${preguntasParaEsteTest.length} preguntas al azar. 💬`, "bot");
   setTimeout(mostrarPregunta, 500);
@@ -2063,5 +2063,6 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("btnC").onclick = () => responder("c");
   document.getElementById("btnD").onclick = () => responder("d");
 });
+
 
 
